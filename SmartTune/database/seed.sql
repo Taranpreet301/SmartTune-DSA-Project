@@ -1,0 +1,2 @@
+-- Runtime seed data is inserted by backend/database.py only when songs is empty.
+-- Demo tracks contain metadata only; users upload audio they are licensed to use.

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+instance/
+uploads/songs/*
+!uploads/songs/.gitkeep
+uploads/covers/*
+!uploads/covers/.gitkeep
+*.sqlite3
+.pytest_cache/
